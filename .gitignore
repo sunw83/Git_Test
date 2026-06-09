@@ -45,3 +45,13 @@ $RECYCLE.BIN/
 Network Trash Folder
 Temporary Items
 .apdisk
+
+# Cursor MCP auto-generated cache (do not commit)
+.cursor/projects/
+mcps/
+
+# Secrets
+.env
+.env.*
+*.pem
+*.pfx
